@@ -1,0 +1,4 @@
+pyinstaller
+Pillow
+PySide6
+send2trash

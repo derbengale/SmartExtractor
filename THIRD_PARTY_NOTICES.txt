@@ -1,0 +1,37 @@
+﻿Smart Archive Extractor — Third-Party Notices
+=============================================
+This application distributes third-party components. Their licenses follow,
+or are included as separate files alongside this application.
+
+7-Zip (bundled)
+---------------
+Used for archive extraction. 7-Zip is created by Igor Pavlov,
+(C) 1999-2025 Igor Pavlov.
+License: GNU LGPL (some code under BSD 2/3-clause).
+The complete license text is shipped as `License.txt` in the `7zip` folder
+of this installation, and in the installer itself (`7zip\License.txt`).
+Project: https://www.7-zip.org/
+
+SetUserFTA (bundled with the installer)
+---------------------------------------
+Used by the installer to set per-user default file associations on Windows.
+Created by Christoph Kolbicz (Kolbicz IT).
+License: Freeware for personal, non-commercial use.
+License text: `SetUserFTA_EULA.txt` in the installation folder.
+Project: https://setuserfta.com/
+
+PySide6 / Qt
+------------
+GUI framework (Qt for Python).
+License: GNU LGPLv3.
+Project: https://www.qt.io/qt-for-python
+
+send2trash
+----------
+Cross-platform send-to-trash library.
+License: BSD-style (permissive).
+
+Icon
+----
+Document icon created by Freepik - Flaticon.
+https://www.flaticon.com/free-icons/document (Free license terms apply).
